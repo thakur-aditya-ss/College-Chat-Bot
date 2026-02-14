@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.chatbot-container {
+    width: 400px;
+    height: 550px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.chatbot-header {
+    background: #007bff;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.chatbot-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.chatbot-header p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.chatbox {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.chatbox .chat {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.chatbox .chat p {
+    padding: 10px 15px;
+    border-radius: 18px;
+    max-width: 75%;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+.chatbox .chat.incoming p {
+    background: #e4e6eb;
+    color: #000;
+    border-bottom-left-radius: 0;
+}
+
+.chatbox .chat.outgoing {
+    justify-content: flex-end;
+}
+
+.chatbox .chat.outgoing p {
+    background: #007bff;
+    color: #fff;
+    border-bottom-right-radius: 0;
+}
+
+.chat-input {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-top: 1px solid #ddd;
+    background: #f9f9f9;
+}
+
+.chat-input textarea {
+    flex-grow: 1;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    resize: none;
+    outline: none;
+    margin-right: 10px;
+    max-height: 100px;
+    overflow-y: auto;
+}
+
+.chat-input #send-btn {
+    background: #007bff;
+    color: #fff;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: background 0.3s ease;
+}
+
+.chat-input #send-btn:hover {
+    background: #0056b3;
+}
+
+/* Scrollbar styling */
+.chatbox::-webkit-scrollbar {
+    width: 8px;
+}
+
+.chatbox::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 10px;
+}
